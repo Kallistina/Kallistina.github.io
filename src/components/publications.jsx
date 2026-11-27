@@ -21,7 +21,7 @@ const Authors = ({ authors }) => (
 const mainLink = (pub) => Object.values(pub.links || {}).find(Boolean);
 
 // How each key in a publication's `links` is shown on the page.
-const linkLabels = { arxiv: "arXiv", openreview: "OpenReview", pdf: "PDF", doi: "DOI", code: "Code", thesis: "Thesis" };
+const linkLabels = { arxiv: "arXiv", openreview: "OpenReview", acmdl: "ACM DL", pdf: "PDF", doi: "DOI", code: "Code", thesis: "Thesis" };
 
 const Publications = () => (
   <Section id="publications" title="Publications">

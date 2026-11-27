@@ -99,52 +99,51 @@ export const experience = [
 
 // Newest first. Fields: authors, title, venue, year, status (optional), links { pdf, doi, code }.
 export const publications = [
-  // Hidden for now — remove the "// " to show these two papers again.
-  // {
-  //   authors: "K. Despotidou, T. Papamarkou, Y. Ioannidis",
-  //   title: "Privacy-Preserving Federated SHAP Explanations of Clinical Prediction Models",
-  //   venue: "Privacy Enhancing Technologies Symposium (PETS)",
-  //   year: "2027",
-  //   status: "Under submission",
-  //   links: { thesis: "https://pergamos.lib.uoa.gr/en/item/uoadl:5452272" },
-  // },
-  // {
-  //   authors: "G. Stamatelis, K. Despotidou, I. Koutsopoulos",
-  //   title: "Communication Efficient Agreement on State and Uncertainty in Multi-Agent Networks",
-  //   venue: "European Control Conference (ECC)",
-  //   year: "2027",
-  //   status: "Under submission",
-  //   links: {},
-  // },
+  {
+    authors: "K. Despotidou, T. Papamarkou, Y. Ioannidis",
+    title: "Privacy-Preserving Federated SHAP Explanations of Clinical Prediction Models",
+    venue: "Privacy Enhancing Technologies Symposium (PETS)",
+    year: "2027",
+    status: "Under review",
+    links: {},
+  },
+  {
+    authors: "G. Stamatelis, K. Despotidou, I. Koutsopoulos",
+    title: "Communication Efficient Agreement on State and Uncertainty in Multi-Agent Networks",
+    venue: "European Control Conference (ECC)",
+    year: "2027",
+    status: "Under review",
+    links: {},
+  },
   {
     authors:
-      "T. Mailis, Y. Foufoulas, K. Filippopolitis, K. Despotidou, T. M. Karampatsis, A. Ktenidis, E. Mailli, T. Papamarkou, Y. Ioannidis",
+      "T. Mailis, Y. Foufoulas, K. Filippopolitis, K. Despotidou, T. Karampatsis, A. Ktenidis, E. Mailli, T. Papamarkou, Y. Ioannidis",
     title: "FeTA: A Fresh Slice of Federated Tensor Algebra",
     venue: "International Conference on Extending Database Technology (EDBT)",
     year: "",
-    status: "Under submission",
+    status: "Under review",
     links: {},
   },
   {
     authors:
-      "Y. Foufoulas, A. Ktenidis, K. Filippopolitis, K. Despotidou, T. Mailis, T. M. Karampatsis, E. Mailli, T. Papamarkou, Y. Ioannidis",
+      "Y. Foufoulas, A. Ktenidis, K. Filippopolitis, K. Despotidou, T. Mailis, T. Karampatsis, E. Mailli, T. Papamarkou, Y. Ioannidis",
     title: "Accelerating Federated Learning via Optimized Database UDF Execution",
     venue: "ACM Conference on Management of Data (SIGMOD)",
     year: "2027",
-    status: "Under submission",
+    status: "Under review",
     links: {},
   },
   {
-    authors: "G. Zamzmi, K. Despotidou, E. Puyol Anton, T. Papamarkou, Y. Ioannidis",
+    authors: "G. Zamzmi, K. Despotidou, E. Puyol Antón, T. Papamarkou, Y. Ioannidis",
     title: "Explainable AI as a Clinical Decision-Support Intervention",
-    venue: "BJR | Artificial Intelligence (British Institute of Radiology)",
+    venue: "BJR | Artificial Intelligence, British Institute of Radiology",
     year: "2026",
-    status: "Under submission",
+    status: "Minor revision",
     links: {},
   },
   {
     authors:
-      "T. Mailis, T. Papamarkou, A. Ktenidis, K. Despotidou, K. Filippopolitis, Y. Foufoulas, T. M. Karampatsis, E. Mailli, Y. Ioannidis",
+      "T. Mailis, T. Papamarkou, A. Ktenidis, K. Despotidou, K. Filippopolitis, Y. Foufoulas, T. Karampatsis, E. Mailli, Y. Ioannidis",
     title: "A Typed Tensor Language for Shared-State Federated Computation",
     venue: "Advances in Neural Information Processing Systems (NeurIPS)",
     year: "2026",
@@ -153,15 +152,15 @@ export const publications = [
   },
   {
     authors:
-      "Y. Foufoulas, T. Mailis, K. Filippopolitis, K. Despotidou, T. M. Karampatsis, A. Ktenidis, E. Mailli, T. Papamarkou, Y. Ioannidis",
+      "Y. Foufoulas, T. Mailis, K. Filippopolitis, K. Despotidou, T. Karampatsis, A. Ktenidis, E. Mailli, T. Papamarkou, Y. Ioannidis",
     title: "Federated Tensor Algebra: A New Programming Paradigm for Federated Analytics and Learning",
-    venue: "ACM AI Leadership Summit",
+    venue: "ACM AI Leadership Summit, Atlanta, GA, USA",
     year: "2026",
-    status: "",
-    links: { pdf: "https://dl.acm.org/doi/pdf/10.1145/3806096.3844813" },
+    status: "Poster presenter",
+    links: { acmdl: "https://dl.acm.org/doi/pdf/10.1145/3806096.3844813" },
   },
   {
-    authors: "G. Zamzmi, E. Puyol Anton, K. Despotidou, T. Papamarkou, Y. Ioannidis",
+    authors: "G. Zamzmi, E. Puyol Antón, K. Despotidou, T. Papamarkou, Y. Ioannidis",
     title: "Rethinking Explainability for Clinical Trust: A Task-Specific Communicative Layer",
     venue: "Joint FAIMI, BRIDGE and EPIMI Workshop at MICCAI",
     year: "2026",
