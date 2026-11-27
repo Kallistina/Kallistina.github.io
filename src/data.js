@@ -149,7 +149,7 @@ export const publications = [
     venue: "Advances in Neural Information Processing Systems (NeurIPS)",
     year: "2026",
     status: "",
-    links: { arxiv: "https://arxiv.org/abs/2605.21103" },
+    links: { openreview: "https://openreview.net/pdf?id=jfzDfme1bL" },
   },
   {
     authors:
@@ -166,7 +166,7 @@ export const publications = [
     venue: "Joint FAIMI, BRIDGE and EPIMI Workshop at MICCAI",
     year: "2026",
     status: "",
-    links: {},
+    links: { openreview: "https://openreview.net/pdf?id=spHCi6S00l" },
   },
 ];
 
